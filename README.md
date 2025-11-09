@@ -1,0 +1,1 @@
+# argocd-speedykoreacorp-shop
